@@ -2065,7 +2065,7 @@ const fire = (element, data) => {
   element.dispatchEvent(event);
   return event;
 };
-let WorkflowComments = _decorate([e$3('wf-comments')], function (_initialize, _LitElement) {
+let WorkflowComments = _decorate([e$3('uap-comments')], function (_initialize, _LitElement) {
   class WorkflowComments extends _LitElement {
     constructor(...args) {
       super(...args);
